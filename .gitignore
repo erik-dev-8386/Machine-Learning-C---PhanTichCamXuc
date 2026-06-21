@@ -1,0 +1,23 @@
+## Ignore Visual Studio Temporary Files and Folders
+# Thư mục chứa cấu hình cá nhân và cache của VS (như trong ảnh của bạn)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore Build Outputs
+# Bỏ qua các file exe, dll sinh ra khi bạn bấm F5/Build
+[Bb]in/
+[Ob]j/
+
+## Ignore ML.NET generated large logs/caches if any
+# Giữ lại file .mbconfig và .mlnet nhưng bỏ qua log tạm
+*.log
+.metadata/
+
+## Ignore OS generated files
+# File rác của hệ điều hành Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
